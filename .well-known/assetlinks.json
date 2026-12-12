@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.callest2017dev.arokko",
+      "sha256_cert_fingerprints": [
+        "B4:C1:64:A1:43:F8:7E:B1:32:86:F9:37:E3:25:AD:14:0C:B4:62:73:13:2F:DB:D5:60:9E:81:B4:60:56:EE:E6"
+      ]
+    }
+  }
+]
